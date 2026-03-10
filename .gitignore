@@ -1,0 +1,8 @@
+*.csv
+models/
+.ipynb_checkpoints/
+__pycache__/
+*.h5
+*.joblib
+*.npz
+*.pkl
